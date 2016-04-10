@@ -1,7 +1,7 @@
-* [首頁](https://github.com/MrYsLab/s2aio/wiki)
+* [首頁](https://github.com/beardad1975/s2aio/wiki)
 * 在安裝s2aio之前
-  * [安裝 Python 3.5](https://github.com/MrYsLab/s2aio/wiki/Installing-Python-3.5)
-  * [安裝 Arduino IDE](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Arduino-IDE)
+  * [安裝 Python 3.5](https://github.com/beardad1975/s2aio/wiki/Installing-Python-3.5)
+  * [安裝 Arduino IDE](https://github.com/beardad1975/s2aio/wiki/Installing-the-Arduino-IDE)
   * [在Arduino上安裝 FirmataPlus(韌體) - **必需**](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
   * [安裝 Scratch 離線編輯器](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Scratch-Offline-Editor)
 * [安裝 s2aio](https://github.com/MrYsLab/s2aio/wiki/Installing-s2aio)
