@@ -21,8 +21,8 @@
 * 葡萄牙文 (PT)
 * 西班牙文 (ES)
 
-### **Features**
-* Written in Python using the new Python 3.5 asyncio library. 
-* Cross platform - works with Windows, Mac and Linux.
-* Easy to install.
-* Easy to use.
+### **特色**
+* 以Python程式語言寫成並使用新的Python 3.5的asyncio函式庫。 
+* 跨平台 - 可在Windows，Mac與Linux上運行。
+* 安裝容易。
+* 使用容易。
