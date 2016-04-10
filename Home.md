@@ -8,7 +8,7 @@
 
 ![](https://github.com/beardad1975/s2aio/blob/master/images/examples/blink.png)
 
-### **s2aio的程式積木有以下各國語言的翻譯:
+### **s2aio的程式積木有以下各國語言的翻譯:**
 * 英文 (EN)
 * 簡體中文 (zh-CN)
 * 繁體中文 (zh-TW)
