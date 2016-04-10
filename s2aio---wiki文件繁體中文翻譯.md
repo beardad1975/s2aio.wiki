@@ -2,7 +2,7 @@
 
 ## ** 配合Scratch 2.0(離線版)與Snap!的Arduino擴充程式**
 
- ![](https://github.com/MrYsLab/s2aio/blob/master/images/happy.png)
+ ![](https://github.com/beardad1975/s2aio/blob/master/images/happy.png)
 
 Program, control and monitor an [Arduino](https://www.arduino.cc/) board using the [Scratch](scratch.mit.edu) or [Snap!](http://snap.berkeley.edu/) visual programming languages without having to learn the C++. 
 
