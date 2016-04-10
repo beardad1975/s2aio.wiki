@@ -1,10 +1,10 @@
-Install the latest version of the Arduino IDE from the [Arduino download page](https://www.arduino.cc/en/Main/Software).
+從 [Arduino 網站](https://www.arduino.cc/en/Main/Software)下載最新的Arduino IDE
 
-When installing, you may be prompted to load a driver for USB/Serial communication. Please load the driver.
+在安裝過程，你會看到一個安裝USB序列通訊的驅動程式。請記得要安裝這個驅動程式。
 
-After installation, connect your Arduino to your computer with the USB cable.
+在安裝完成後，用USB線，將你的Arduino連接上電腦。
 
-Open the IDE and from the **Tools** menu,  select the **Board** type and **Port**.
+打開 Arduino IDE，從**工具** 選單，依你的情形選擇 **板子** 類型和 **序列埠**。
 
 Next, from the **File/Examples/01.Basics** menu, select the **Blink** sketch and upload it to the Arduino to verify that you can communicate with the Arduino.
 
