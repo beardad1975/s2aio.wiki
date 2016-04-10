@@ -1,8 +1,8 @@
-To install Python 3.5, go to the [Python home page](https://www.python.org/), and download the 3.5 distribution for your operating system.
+要安裝Python 3.5，請到[Python網站](https://www.python.org/), 依你的作業系統來下載安裝。
 
-If you have Python 2.7 installed, you do not need to remove it. 
+如果你已安裝過Python 2.7，並不需要移除。 
 
-**You must use Python 3.5 to run s2aio** 
+**為了使用s2aio，請安裝Python 3.5(勿低於此版本)** 
 
 During the installation process, if there is a checkbox to add Python 3.5 to your path, make sure it is checked before proceeding with the installation.
 
