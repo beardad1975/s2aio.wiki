@@ -6,7 +6,7 @@
 
 打開 Arduino IDE，從**工具** 選單，依你的情形選擇 **板子** 類型和 **序列埠**。
 
-Next, from the **File/Examples/01.Basics** menu, select the **Blink** sketch and upload it to the Arduino to verify that you can communicate with the Arduino.
+接著，從 **檔案/範例/01.Basics** 選單，選擇**Blink**草稿，並上傳到Arduino，這個動作用來確認是否可以與Arduino進行通訊。
 
 For Linux users, if you are having trouble upload the sketch, you may have to add yourself to the _dialout_ group. To do this, open a terminal window and type:
 
