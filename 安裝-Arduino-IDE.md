@@ -8,10 +8,10 @@
 
 接著，從 **檔案/範例/01.Basics** 選單，選擇**Blink**草稿，並上傳到Arduino，這個動作用來確認是否可以與Arduino進行通訊。
 
-For Linux users, if you are having trouble upload the sketch, you may have to add yourself to the _dialout_ group. To do this, open a terminal window and type:
+如果你是Linux的使用者，而且無法做上傳動作，你可能要將你的使用者帳號加入_dialout_ 群組。做法是把開終端機視窗，然後輸入以下命令
 
 sudo usermod -a -G dialout YOUR_USER_NAME
 
-Log out of linux and log back in, then open the IDE and verify that you can upload the Blink sketch.
+登出後，再登入一次。打開Arduino IDE並確認是可否可以上傳Blink。
 
 Once that is successful, upload StandardFirmata (supplied with the Arduino IDE) or FirmataPlus. Instructions to load FirmataPlus can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino). To use either the sonar or tone features of s2aio, FirmataPlus is required to be uploaded to the Arduino.
