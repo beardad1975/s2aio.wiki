@@ -14,4 +14,4 @@ sudo usermod -a -G dialout YOUR_USER_NAME
 
 登出後，再登入一次。打開Arduino IDE並確認是可否可以上傳Blink。
 
-Once that is successful, upload StandardFirmata (supplied with the Arduino IDE) or FirmataPlus. Instructions to load FirmataPlus can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino). To use either the sonar or tone features of s2aio, FirmataPlus is required to be uploaded to the Arduino.
+當你成功完成以上動作後，就可以上傳韌體StandardFirmata (Arduino IDE己內附)或者是FirmataPlus。[這裡](https://github.com/beardad1975/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)有上傳FirmataPlus韌體的教學。如果要使用s2aio的「超音波」或「音調」功能，你必須要上傳FirmataPlus韌體。
