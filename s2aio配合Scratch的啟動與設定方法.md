@@ -39,9 +39,9 @@ s2aio -l 3
 請注意選項中的'l'是小寫L，並不是數字1。
 
 如果你想要把預設語言改成英文以外的語言，請看下面的**_"Customizing s2aio Startup Behavior"_**
-### COMPORT OPTION
-The program will automatically detect the Arduino COM PORT. If you wish to explicitly set the COM PORT, use this option. 
-So for example, to start s2aio for COM23, you would type:
+### COMPORT 序列埠參數選項
+s2aio會自動偵測Arduino的序列連接埠。如果你想要手動設定連接埠號碼，就可以用此參數選項。
+比如說要讓s2aio使用COM23，可以輸入：
 
 `s2aio -p COM23`
 
