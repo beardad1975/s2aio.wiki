@@ -21,8 +21,8 @@ optional arguments:
                 packages/s2aio (設定python程式路徑)
   -v            Print version and Python path (印出版本與python程式路徑)
 ```
-### CLIENT OPTION
-The default client is **Scratch**. If you wish to launch **Snap!** on your internet browser, use the _**-c snap**_ option. For more information on using Snap!, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
+### CLIENT 客戶端參數選項
+預設的客戶端程式是 **Scratch**。 如果你要在瀏覽器啟動 **Snap!**，請用_**-c snap**_ 的參數。 For more information on using Snap!, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
 If you want to launch a client manually, select the no_client option. 
 
 Note: The Scratch client option will auto detect when the Scratch editor is closed. Within 2 seconds, s2aio will close as well. If you select no_client, this feature is disabled.
