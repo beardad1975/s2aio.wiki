@@ -1,8 +1,8 @@
-## Starting s2aio
-From a command or terminal window, simply type:
+## 啟動s2aio
+只要在命令列(或命令列視窗)輸入
 **s2aio**
 
-This will start Scratch and the default English language programming blocks will be installed in the _**More Blocks**_ tab of the editor. 
+會自動啟動Scratch，而且預設的英文程式積木會被安裝在Scratch的**更多積木**中。 
 
 ## Command Line Options
 
