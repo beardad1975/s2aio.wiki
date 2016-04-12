@@ -1,16 +1,14 @@
-s2aio supplies ten custom Scratch programming blocks and each block has its own detailed description page contained in this wiki.
+s2aio在Scratch中自訂了10個程式積木，在wiki裡有每個積木的詳細說明。
 
-The Scratch blocks are all installed into the **More Blocks** tab of the Scratch editor.
+當s2aio的程式積木匯入後，會出現在Scratch編輯器的「更多積木」區裡。
 
-The Snap! blocks are located under various tabs within the Snap! eidtor. The tab location for a specific block is provided in the detailed description page for the block.
-
- * [Analog Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Analog-Pin-Configuration)
- * [Digital Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration)
- * [Analog Write (PWM)](https://github.com/MrYsLab/s2aio/wiki/Analog-Write)
- * [Digital Write](https://github.com/MrYsLab/s2aio/wiki/Digital-Write)
- * [Tone](https://github.com/MrYsLab/s2aio/wiki/Tone)
- * [No Tone](https://github.com/MrYsLab/s2aio/wiki/No-Tone)
- * [Servo](https://github.com/MrYsLab/s2aio/wiki/Servo)
- * [Analog Read](https://github.com/MrYsLab/s2aio/wiki/Analog-Read)
- * [Digital Read](https://github.com/MrYsLab/s2aio/wiki/Digital-Read)
- * [Debugger](https://github.com/MrYsLab/s2aio/wiki/Debugger)
+ * [類比腳位設定](https://github.com/MrYsLab/s2aio/wiki/Analog-Pin-Configuration)
+ * [數位腳位設定](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration)
+ * [類比輸出(PWM)](https://github.com/MrYsLab/s2aio/wiki/Analog-Write)
+ * [數位輸出](https://github.com/MrYsLab/s2aio/wiki/Digital-Write)
+ * [音調](https://github.com/MrYsLab/s2aio/wiki/Tone)
+ * [關閉音調](https://github.com/MrYsLab/s2aio/wiki/No-Tone)
+ * [伺服機](https://github.com/MrYsLab/s2aio/wiki/Servo)
+ * [讀取類比腳位](https://github.com/MrYsLab/s2aio/wiki/Analog-Read)
+ * [讀取數位腳位](https://github.com/MrYsLab/s2aio/wiki/Digital-Read)
+ * [除錯工具](https://github.com/MrYsLab/s2aio/wiki/Debugger)
