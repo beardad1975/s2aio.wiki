@@ -10,8 +10,8 @@ optional arguments:
                 9=Italian(IT) 10=Portuguese(PT) 11=Spanish(ES)
   -p COMPORT    Arduino COM port - e.g. /dev/ttyACMO or COM3 (如果Arduino的連接埠com3，則用-p com3)
   -b BASE_PATH  Python File Path - e.g. /usr/local/lib/python3.5/dist-
-                packages/s2aio
-  -v            Print version and Python path
+                packages/s2aio (設定python程式路徑)
+  -v            Print version and Python path (印出版本與python程式路徑)
 ```
 
 **IMPORTANT NOTE:** The **language** option is only available for Scratch clients.
