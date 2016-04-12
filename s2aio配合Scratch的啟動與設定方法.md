@@ -45,14 +45,14 @@ s2aio會自動偵測Arduino的序列連接埠。如果你想要手動設定連�
 
 `s2aio -p COM23`
 
-### BASE_PATH OPTION
-The program automatically determines where the s2aio library files were installed during the pip installation. If you wish to explicitly change the path to these files, you may use this option.
-Example:
+### BASE_PATH 路徑參數選項
+s2aio會自動偵測相關的函式庫是否已經由pip安裝。如果要改變相關的路衡，可以使用這個選項。
+範例:
 
 `s2aio -b /usr/local/lib/python3.5/dist-packages/s2aio`
 
-### VERSION OPTION
-The -v option will print both the s2aio version number and the Python path to the s2aio library files.
+### VERSION 版本參數選項
+參數選項 -v 會印出s2aio的版本號碼和s2aio函式庫的python路徑。
 ```
 ~$ s2aio -v
 
