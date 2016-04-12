@@ -19,7 +19,7 @@
   * [數位輸出](https://github.com/beardad1975/s2aio/wiki/Digital-Write)
   * [播放音調](https://github.com/beardad1975/s2aio/wiki/Tone)
   * [關閉音調](https://github.com/beardad1975/s2aio/wiki/No-Tone)
-  * [伺服馬達](https://github.com/beardad1975/s2aio/wiki/Servo)
+  * [伺服機(伺服馬達)](https://github.com/beardad1975/s2aio/wiki/Servo)
   * [讀取類比腳位](https://github.com/beardad1975/s2aio/wiki/Analog-Read)
   * [讀取數位腳位](https://github.com/beardad1975/s2aio/wiki/Digital-Read)
   * [除錯工具](https://github.com/beardad1975/s2aio/wiki/Debugger)
