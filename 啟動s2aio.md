@@ -14,9 +14,9 @@ optional arguments:
   -v            Print version and Python path (印出版本與python程式路徑)
 ```
 
-**IMPORTANT NOTE:** The **language** option is only available for Scratch clients.
+**請注意：**   選項**language**只能在客戶端(client)設定為Scratch時使用。
 
-For details on starting s2aio for Scratch click [here](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch).
+關於啟動s2aio並對應Scratch請看[這裡](https://github.com/beardad1975/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch).
 
-For details on starting s2aio for Snap! click [here]
-(https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!).
+關於啟動s2aio並對應Snap!請看[這裡]
+(https://github.com/beardad1975/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!).
