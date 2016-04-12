@@ -38,7 +38,7 @@ s2aio -l 3
 
 請注意選項中的'l'是小寫L，並不是數字1。
 
-如果你想要把預設語言改成英文以外的語言，請看下面的**_"Customizing s2aio Startup Behavior"_**
+如果你想要把預設語言改成英文以外的語言，請看下面的**_"改變s2aio的啟動預設設定"_**
 ### COMPORT 序列埠參數選項
 s2aio會自動偵測Arduino的序列連接埠。如果你想要手動設定連接埠號碼，就可以用此參數選項。
 比如說要讓s2aio使用COM23，可以輸入：
@@ -60,19 +60,17 @@ s2aio version 1.4 - 16 Nov 2015
 Python path = /usr/local/lib/python3.5/dist-packages/s2aio
 ```
 
-## Customizing s2aio Startup Behavior
-The s2aio library contains a file called **configuration.cfg** that is located in the **configuration** directory of the library. Using the path shown above, the configuration file would be found in the /usr/local/lib/python3.5/dist-packages/s2aio/configuration directory. The path for your system may be different. Use the -v option to determine the path.
+##改變s2aio的啟動預設設定
+s2aio函式庫裡有個**configuration**的資料夾，裡面有個檔案是 **configuration.cfg**。利用s2aio -v中所顯示的路徑，就可以從裡面找到。
 
-Before making any changes to this file, it is strongly suggested that you make a backup copy of the file.
+在你更改這個檔案之前，強烈建議你先做個備份。
 
-### Changing The Default Start Up Language
-To change the default startup language from English, change:
+### 改變預設的啟動語言。
+如果要依變預設的語文為中文，請將下列這行
 
 `scratch_language = 1`
 
-To 
-`scratch_language = LANGUAGE OF YOUR CHOICE`
+改成 
+`scratch_language = 3`
 
-So for example if you wish the default language to be French edit this line to read:
-
-`scratch_language = 5`
+(或是你要的語言代號)
