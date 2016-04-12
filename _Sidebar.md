@@ -8,7 +8,7 @@
 
 * [安裝 s2aio](https://github.com/beardad1975/s2aio/wiki/安裝s2aio)
 
-* [啟動 s2aio](https://github.com/beardad1975/s2aio/wiki/Starting-s2aio)
+* [啟動 s2aio](https://github.com/beardad1975/s2aio/wiki/啟動s2aio)
   * [啟動與設定s2aio(對應Scratch)](https://github.com/beardad1975/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch)
   * [啟動與設定s2aio(對應Snap!)](https://github.com/beardad1975/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
 
