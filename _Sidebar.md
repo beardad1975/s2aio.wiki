@@ -6,7 +6,7 @@
   * [在Arduino上安裝 FirmataPlus(韌體) - **必需**](https://github.com/beardad1975/pymata-aio/wiki/上傳-FirmataPlus韌體到Arduino)
   * [安裝 Scratch 離線編輯器](https://github.com/beardad1975/s2aio/wiki/安裝Scratch離線編輯器)
 
-* [安裝 s2aio](https://github.com/beardad1975/s2aio/wiki/Installing-s2aio)
+* [安裝 s2aio](https://github.com/beardad1975/s2aio/wiki/安裝s2aio)
 
 * [啟動 s2aio](https://github.com/beardad1975/s2aio/wiki/Starting-s2aio)
   * [啟動與設定s2aio(對應Scratch)](https://github.com/beardad1975/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch)
