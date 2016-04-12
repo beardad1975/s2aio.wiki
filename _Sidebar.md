@@ -13,8 +13,8 @@
   
 
 * [s2aio程式積木](https://github.com/beardad1975/s2aio/wiki/s2aio程式積木)
-  * [類比腳位設定](https://github.com/beardad1975/s2aio/wiki/類比腳位設定)
-  * [數位腳位設定](https://github.com/beardad1975/s2aio/wiki/Digital-Pin-Configuration)
+  * [設定類比腳位](https://github.com/beardad1975/s2aio/wiki/設定類比腳位)
+  * [設定數位腳位](https://github.com/beardad1975/s2aio/wiki/Digital-Pin-Configuration)
   * [類比輸出(PWM)](https://github.com/beardad1975/s2aio/wiki/Analog-Write)
   * [數位輸出](https://github.com/beardad1975/s2aio/wiki/Digital-Write)
   * [播放音調](https://github.com/beardad1975/s2aio/wiki/Tone)
