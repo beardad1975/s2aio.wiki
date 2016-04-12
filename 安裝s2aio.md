@@ -1,12 +1,12 @@
-Make sure that you have an internet connection.
+安裝前，請先確認你的網路連線是正常的。
 
-For **Windows users**, open a command window and type:
+**Windows使用者**，請開啟命令提示視窗，然後輸入：
 
 **pip install s2aio**
 
-For **Linux users**, open a terminal window and type:
+**Linux使用者**，請開啟命令提示視窗，然後輸入：
 
 **sudo pip3 install s2aio**
 
-This command will install s2aio and all of its required libraries. An executable file will be installed on the execution path for easy startup.
+這個命令會安裝s2aio以及所需的程式庫。執行檔會安裝在可執行的路徑，方便啟動程式。
 
