@@ -10,7 +10,7 @@
 
 * [啟動 s2aio](https://github.com/beardad1975/s2aio/wiki/啟動s2aio)
   * [s2aio配合Scratch的啟動與設定方法](https://github.com/beardad1975/s2aio/wiki/s2aio配合Scratch的啟動與設定方法)
-  * [啟動與設定s2aio(對應Snap!)](https://github.com/beardad1975/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
+  * [s2aio配合Snap!的啟動與設定方法](https://github.com/beardad1975/s2aio/wiki/s2aio配合Snap!的啟動與設定方法)
 
 * [s2aio程式積木](https://github.com/beardad1975/s2aio/wiki/s2aio-Programming-Blocks)
   * [類比腳位設定](https://github.com/beardad1975/s2aio/wiki/Analog-Pin-Configuration)
