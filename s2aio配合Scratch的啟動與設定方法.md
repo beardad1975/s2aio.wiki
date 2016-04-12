@@ -22,24 +22,23 @@ optional arguments:
   -v            Print version and Python path (印出版本與python程式路徑)
 ```
 ### CLIENT 客戶端參數選項
-預設的客戶端程式是 **Scratch**。 如果你要在瀏覽器啟動 **Snap!**，請用_**-c snap**_ 的參數。 For more information on using Snap!, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
-If you want to launch a client manually, select the no_client option. 
+預設的客戶端程式是 **Scratch**。
+如果你不想讓s2aio啟動Scratch，請用 no_client 的參數選項。(用法： -c no_client) 
 
-Note: The Scratch client option will auto detect when the Scratch editor is closed. Within 2 seconds, s2aio will close as well. If you select no_client, this feature is disabled.
+注意：如果你有設定客戶端參數選項設為Scratch，s2aio會自動檢查Scratch是否有關閉，如果Scratch關閉了，s2aio在2秒內就會關閉。如果你不想要這個機制，請把定客戶端參數選項設為no_client。
 
-### LANGUAGE OPTION
-By default, Scratch is started using English language programming blocks. To have Scratch initialize with a different language set, use the language option. Select the language ID from the choices shown above.
+### LANGUAGE 語言參數選項
+在預設狀況下，開啟Scratch客戶端程式，會自動匯入s2aio英文積木。要讓Scratch自動開啟別的語言積木，要用language參數選項。請依上方說明選擇你要的語言。
 
-So for example if you wish to start Scratch with the programming blocks for the French language, you would start s2aio with:
+比如說，要讓s2aio自動開啟Scratch並匯入中文積木，你要用下列的方法啟動s2aio：
 
 `
-s2aio -l 5
+s2aio -l 3
 `
 
-Please note that the option is the letter 'l' and not the numeral 1.
+請注意選項中的'l'是小寫L，並不是數字1。
 
-If you would like to set the default language to something other than English, please see **_"Customizing s2aio Startup Behavior"_** below
-
+如果你想要把預設語言改成英文以外的語言，請看下面的**_"Customizing s2aio Startup Behavior"_**
 ### COMPORT OPTION
 The program will automatically detect the Arduino COM PORT. If you wish to explicitly set the COM PORT, use this option. 
 So for example, to start s2aio for COM23, you would type:
