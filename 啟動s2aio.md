@@ -16,7 +16,7 @@ optional arguments:
 
 **請注意：**   選項**language**只能在客戶端參數(CLIENT)設定為Scratch時使用。
 
-關於啟動s2aio配合Scratch請看[這裡](https://s2aio配合Scratch的啟動與設定方法).
+關於啟動s2aio配合Scratch請看[這裡](https://github.com/beardad1975/s2aio/wiki/s2aio配合Scratch的啟動與設定方法).
 
 關於啟動s2aio配合Snap!請看[這裡]
 (https://github.com/beardad1975/s2aio/wiki/s2aio配合Snap!的啟動與設定方法).
