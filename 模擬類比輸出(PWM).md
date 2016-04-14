@@ -2,9 +2,9 @@
 
 這個積木的功能是設定模擬類比輸出(PWM)的腳位。
 
-Enter the pin number and PWM value in the range of 0-255. 
+需要輸入腳位號碼或PWM值(0到255)。
 
-SPECIAL NOTE: Configuring pins, other than this pin, for Tone or Servo operation can interfere with PWM operation. Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
+請特別注意：在設定腳位時，其他腳位的音調或超音波操作，有可能會影響設定腳位的PWM。 Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
  
 ###Debugging Values
 | Debugger Value | Explanation |
