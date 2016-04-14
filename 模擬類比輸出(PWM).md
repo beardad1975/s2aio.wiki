@@ -4,14 +4,14 @@
 
 需要輸入腳位號碼或PWM值(0到255)。
 
-請特別注意：在設定腳位時，其他腳位的音調或超音波操作，有可能會影響設定腳位的PWM。 Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
+請特別注意：在設定腳位時，其他腳位的音調或超音波操作，有可能會影響設定腳位的PWM。音調模式會影響腳位3和11的PWM輸出(非Meag板)。在非Mega板, 伺服機設定會影響腳位9和10的PWM功能。在Mega板上 ，它會影響腳位10和11的PWM功能。
  
-###Debugging Values
-| Debugger Value | Explanation |
+###除錯工具回傳值
+| 名稱 | 說明 |
 |  -------------- |  ------------ |
-| 0 | No Error |
-| 4-1 | The pin number specified is not an integer value |
-| 4-2 | The pin number specified is not a valid pin number |
-| 4-3 | Pin is not configured for PWM output |
-| 4-4 | The PWM value must be an integer
-| 4-5 | The PWM value must be in the range of 0-255
+| 0 | 沒有錯誤 |
+| 4-1 | 指定的腳位號碼不是一個整數值The pin number specified is not an integer value |
+| 4-2 | 指定腳位號碼的不是合理的值 |
+| 4-3 | 指定腳位並沒有設定為PWM模式 |
+| 4-4 | PWM的值必需為整數值 |
+| 4-5 | PWM的值必需在0到255的範圍內 |
