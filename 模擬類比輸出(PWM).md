@@ -1,10 +1,6 @@
 ![](https://github.com/beardad1975/s2aio/blob/master/images/blocks/analogWrite.png)
 
-
-
-**Snap! tab location**: Sensing tab.
-
-This command block configures a pin for PWM output.
+這個積木的功能是設定模擬類比輸出(PWM)的腳位。
 
 Enter the pin number and PWM value in the range of 0-255. 
 
