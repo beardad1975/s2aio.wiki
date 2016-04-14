@@ -1,4 +1,4 @@
-![](https://github.com/MrYsLab/s2aio/blob/master/images/blocks/analogWrite.png)
+![](https://github.com/beardad1975/s2aio/blob/master/images/blocks/analogWrite.png)
 
 
 
