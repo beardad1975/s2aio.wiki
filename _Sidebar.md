@@ -18,7 +18,7 @@
   * [模擬類比輸出(PWM)](https://github.com/beardad1975/s2aio/wiki/模擬類比輸出(PWM))
   * [數位輸出](https://github.com/beardad1975/s2aio/wiki/數位輸出)
   * [播放音調](https://github.com/beardad1975/s2aio/wiki/播放音調)
-  * [關閉音調](https://github.com/beardad1975/s2aio/wiki/No-Tone)
+  * [關閉音調](https://github.com/beardad1975/s2aio/wiki/關閉音調)
   * [伺服機(伺服馬達)](https://github.com/beardad1975/s2aio/wiki/伺服機(伺服馬達))
   * [讀取類比腳位](https://github.com/beardad1975/s2aio/wiki/讀取類比腳位)
   * [讀取數位腳位](https://github.com/beardad1975/s2aio/wiki/讀取數位腳位)
