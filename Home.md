@@ -1,10 +1,10 @@
 # **_s2aio_**
 
-## **Scratch 2.0(離線版)與Snap!的Arduino擴充程式**
+## **一個Scratch 2.0(離線版)與Snap!的Arduino擴充程式**
 
  ![](https://github.com/beardad1975/s2aio/blob/master/images/happy.png)
 
-(譯注：依需求只翻譯Scratch相關部份，Snap!文件請參考頁尾的原始文件)
+(譯注：依需求只翻譯Scratch相關部份，Snap!相關部份請參考頁尾的原文文件)
 
 不需要學習C++程式語言，你只要透過 [Scratch](scratch.mit.edu)或 [Snap!](http://snap.berkeley.edu/)的圖形化程式語言，就可以控制與監控Arduino電路板。
 
