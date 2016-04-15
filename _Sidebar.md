@@ -21,7 +21,7 @@
   * [關閉音調](https://github.com/beardad1975/s2aio/wiki/No-Tone)
   * [伺服機(伺服馬達)](https://github.com/beardad1975/s2aio/wiki/伺服機(伺服馬達))
   * [讀取類比腳位](https://github.com/beardad1975/s2aio/wiki/讀取類比腳位)
-  * [讀取數位腳位](https://github.com/beardad1975/s2aio/wiki/Digital-Read)
+  * [讀取數位腳位](https://github.com/beardad1975/s2aio/wiki/讀取數位腳位)
   * [除錯工具](https://github.com/beardad1975/s2aio/wiki/Debugger)
      * [Summary of Error Codes](https://github.com/beardad1975/s2aio/blob/master/s2aio/miscellaneous/errors.txt)
 
