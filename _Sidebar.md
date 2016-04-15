@@ -26,6 +26,6 @@
      * [回傳值說明總表](https://github.com/beardad1975/s2aio/blob/master/s2aio/miscellaneous/errors.txt)
 
 * 範例
-  * [Blink(閃爍LED)](https://github.com/beardad1975/s2aio/wiki/Blink(閃爍LED))
+  * [閃爍LED](https://github.com/beardad1975/s2aio/wiki/閃爍LED)
   * [使用超音波](https://github.com/beardad1975/s2aio/wiki/使用超音波)
   
