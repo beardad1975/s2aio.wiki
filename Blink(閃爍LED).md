@@ -1,16 +1,16 @@
-Here is a very simple example that will blink the "L" LED attached to pin 13 of an Arduino.
-It requires no additional hardware other than an Arduino board.
+這是一個很簡單的例子，讓Arduino上，與13號腳位連在一起的L的小LED燈閃爍。除了Arduino板以外，不需要其他的硬體。
 
-![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/blink.png)
 
-The script starts with a "When Green Flag Clicked" block.
+![](https://github.com/beardad1975/s2aio/blob/master/images/examples/blink.png)
 
-It is followed by Digital Pin Configuration block. This block sets pin 13 as an enabled Digital Output.
+程式是從「當綠旗被點一下」這個積木開始。
 
-The "forever" loop block contains a Digital Write block that sets pin 13 to a 1.
+再來是設定數位腳位，把13號腳位設為輸出模式，並啟用。
 
-This is followed by a "wait" block set to 1 second.
+在重複執行積木裡面的是數位輸出積木，並把腳位13的值設為1。
 
-Next, is a Digital Write block that sets pin 13 to a 0, followed by a "wait" of 1 second.
+接下來的積木是等待1秒。
 
-When executed, the "L" LED on the Arduino will blink on and off at the rate of 1 second.
+再來，是數位輸出積木，並把腳位13的值設為0，最後再一個等待1秒的積木。
+
+當執行時，Arduino上的L這個LED，會以1秒的間隔，亮與暗，做出閃爍的動作。
