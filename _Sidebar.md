@@ -27,5 +27,5 @@
 
 * 範例
   * [Blink(閃爍LED)](https://github.com/beardad1975/s2aio/wiki/Blink(閃爍LED))
-  * [Using a Sonar Device](https://github.com/beardad1975/s2aio/wiki/Using-a-Sonar-Device)
+  * [使用超音波](https://github.com/beardad1975/s2aio/wiki/使用超音波)
   
