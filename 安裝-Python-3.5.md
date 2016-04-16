@@ -7,6 +7,6 @@
 
 在安裝過程中(譯註：以win版為例)，有個勾選增加PATH環境變數的選項(Add Python 3.5 to PATH), 建議要勾選，再繼續安裝。
 
-![](https://github.com/beardad1975/s2aio/blob/master/images/pythonInstall.png)
+![](https://github.com/beardad1975/hant-translation-for-s2aio/wiki/images/pythonInstall.png)
 
 在安裝後, 打開命令提示字元，輸入**python -V**。 你應該會看到如**Python 3.5.0**的輸出文字.
